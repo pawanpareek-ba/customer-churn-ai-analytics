@@ -2,7 +2,7 @@
 
 **Author:** Pawan Kumar Pareek  
 **Tools Used:** LLM Prompt Workflow (Claude/ChatGPT), Microsoft Excel, PostgreSQL, Power BI  
-**LinkedIn:** https://linkedin.com
+**LinkedIn:** https://www.linkedin.com/in/pawan-pareek-b8291744a/
 
 ---
 
